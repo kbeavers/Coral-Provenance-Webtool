@@ -1,0 +1,5 @@
+sample_id,species,locus_001,locus_002,locus_003,locus_004,locus_005,locus_006,locus_007,locus_008
+LKMS_2026_001,Acropora cervicornis,AA,AG,GG,CT,TT,AC,GG,AT
+LKMS_2026_002,Acropora cervicornis,AG,GG,AG,CC,TT,AA,GT,AT
+LKMS_2026_003,Acropora palmata,AA,AA,GG,CT,TC,AC,GG,TT
+LKMS_2026_004,Orbicella annularis,GG,AG,AA,CC,TT,CC,GT,AT

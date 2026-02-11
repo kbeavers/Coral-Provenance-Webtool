@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stage 2 | Reinforcement Simulations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Coral Provenance Tool</h1>
+      <nav>
+        <a href="index.html">Stage 1: Define Environment</a>
+        <a class="active" href="overview.html">Stage 2: Simulations</a>
+        <a href="feedback.html">Stage 3: Data Updates</a>
+      </nav>
+    </header>
+
+    <main class="page stage2">
+      <section class="card wide">
+        <h2>Stage 2: Reinforcement Simulations</h2>
+        <p id="scenarioSummary" class="mono"></p>
+
+        <div id="simStatus" class="sim-status">
+          <div class="spinner"></div>
+          <p>Running simulations to identify risk-aware restoration decisions...</p>
+        </div>
+
+        <div id="simResults" class="hidden">
+          <div id="overviewMap"></div>
+
+          <h3>Recommended restoration strategies</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Genet</th>
+                <th>Source location</th>
+                <th>Fragments</th>
+                <th>AGF crossing</th>
+                <th>Risk-aware explanation</th>
+              </tr>
+            </thead>
+            <tbody id="strategyRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>Decision Summary</h2>
+        <div id="warningBadges" class="badges"></div>
+
+        <h3>Donor mix</h3>
+        <div id="pieChart" class="pie-chart"></div>
+
+        <ol id="rankedList" class="ranked-list"></ol>
+        <p id="uncertaintyText" class="hint"></p>
+
+        <a class="button-link" href="feedback.html">Go to Stage 3 data updates</a>
+      </aside>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="shared.js"></script>
+    <script src="overview.js"></script>
+  </body>
+</html>
